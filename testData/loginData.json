@@ -1,0 +1,66 @@
+{
+  "loginScenarios": [
+    {
+      "testName": "Standard User Valid Login",
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "expectedResult": "success"
+    },
+
+    {
+      "testName": "Locked User Login",
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "expectedResult": "locked"
+    },
+
+    {
+      "testName": "Problem User Login",
+      "username": "problem_user",
+      "password": "secret_sauce",
+      "expectedResult": "success"
+    },
+
+    {
+      "testName": "Performance User Login",
+      "username": "performance_glitch_user",
+      "password": "secret_sauce",
+      "expectedResult": "success"
+    },
+
+    {
+      "testName": "Error User Login",
+      "username": "error_user",
+      "password": "secret_sauce",
+      "expectedResult": "success"
+    },
+
+    {
+      "testName": "Visual User Login",
+      "username": "visual_user",
+      "password": "secret_sauce",
+      "expectedResult": "success"
+    },
+
+    {
+      "testName": "Invalid Username",
+      "username": "invalid_user",
+      "password": "secret_sauce",
+      "expectedResult": "invalid"
+    },
+
+    {
+      "testName": "Invalid Password",
+      "username": "standard_user",
+      "password": "wrong_password",
+      "expectedResult": "invalid"
+    },
+
+    {
+      "testName": "Empty Credentials",
+      "username": "",
+      "password": "",
+      "expectedResult": "empty"
+    }
+  ]
+}
